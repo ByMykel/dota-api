@@ -479,9 +479,7 @@ function indexContent(eps) {
                     <li><code>&lt;file&gt;.json.md</code>: one endpoint, e.g. <a href="heroes.json.md">heroes.json.md</a></li>
                 </ul>
                 <h3>Good to know</h3>
-                <ul>${TIPS.map(t => `<li>${inlineMd(t)}</li>`).join("")}</ul>
-
-                <p class="footer-note">Not affiliated with Valve. Source on <a href="${REPO_URL}">GitHub</a>.</p>`;
+                <ul>${TIPS.map(t => `<li>${inlineMd(t)}</li>`).join("")}</ul>`;
 }
 
 function endpointContent(ep, prev, next) {

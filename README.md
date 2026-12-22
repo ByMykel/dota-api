@@ -70,4 +70,4 @@ npm run docs
 
 ## License
 
-[MIT](LICENSE). Not affiliated with Valve. Dota 2 and its files belong to Valve Corporation.
+[MIT](LICENSE). Not affiliated with Valve. Dota 2 is a trademark of Valve Corporation. All game content, including names, images and data, belongs to Valve or its respective owners.
