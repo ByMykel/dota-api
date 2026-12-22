@@ -35,6 +35,12 @@ jobs:
         with:
           commit_message: "chore(data): update"
 
+      - name: Update dota-items
+        if: steps.commit.outputs.changes_detected == 'true'
+        run: gh api repos/ByMykel/dota-items/dispatches -f event_type=dota-api-updated
+        env:
+          GH_TOKEN: ${{ secrets.PAT_TOKEN }}
+
       # Commits made by a workflow don't start other workflows
       - name: Deploy docs
         if: steps.commit.outputs.changes_detected == 'true'
