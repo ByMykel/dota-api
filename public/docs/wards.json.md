@@ -1,0 +1,70 @@
+# Wards
+
+Skins for observer and sentry wards.
+
+- URL: https://raw.githubusercontent.com/ByMykel/dota-api/main/public/api/en/wards.json
+- Size: 78 KB, 86 items
+
+## Schema
+
+Array of objects:
+
+| Field | Type | Description |
+| --- | --- | --- |
+| `id` | `string` | Unique identifier |
+| `def_index` | `string` | Id of the item in the game files |
+| `name` | `string` | Display name |
+| `description` | `string \| null` | In-game description |
+| `item_type` | `string` | Item type, like Sword or Taunt |
+| `rarity` | `object` { id, name, color } | Rarity and its hex color |
+| `image` | `string \| null` | Image URL |
+| `created_at` | `string \| null` | Date it was added |
+| `marketable` | `boolean` | Can be sold on the Steam market |
+| `market_hash_name` | `string \| null` | Steam market name without the quality, null when it isn't marketable |
+| `original` | `object` { name, item_name, image_inventory } | Raw values from the game files |
+| `heroes` | `any[]` | Heroes that can use it, empty when it isn't for a hero |
+| `treasures` | `object[]` { id, name, rarity, image } | Treasures it comes in |
+
+## Example
+
+A real item from the English file, with long arrays and text cut short.
+
+```jsonc
+[
+  {
+    id: "ward-10069",
+    def_index: "10069",
+    name: "Skywrath Sentinel",
+    description: "Although she may never reach the lofty hights of the Ghastly Eyrie again, Shendelzare still has allies that will grant her assistance when she requires it.",
+    item_type: "Ward",
+    rarity: {
+      id: "rarity-rare",
+      name: "Rare",
+      color: "#4b69ff",
+    },
+    image: "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttydbPaERSR0Wqmu7LAocGIyi3kajH-HV0c6yemic_EFn9ZP81UriTwn4kJPssjFQ9…",
+    created_at: "2013-06-07",
+    marketable: true,
+    market_hash_name: "Skywrath Sentinel",
+    original: {
+      name: "Skywrath Sentinel",
+      item_name: "#DOTA_Item_Skywrath_Sentinel",
+      image_inventory: "econ/items/wards/skywrath_sentinel/skywrath_sentinel_npc_dota_observer_wards",
+    },
+    heroes: [],
+    treasures: [
+      {
+        id: "treasure-15189",
+        name: "Treasure of Incandescent Wax",
+        rarity: {
+          id: "rarity-rare",
+          name: "Rare",
+          color: "#4b69ff",
+        },
+        image: "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttydbPaERSR0Wqmu7LAocGJG51EejH__awMuvMX6E5lN74Ljj60HYUh7jkZrs_iNI6…",
+      },
+    ],
+  },
+  // 85 more
+]
+```

@@ -1,0 +1,9 @@
+{
+    "name": "dota-api",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "update": "node update.js",
+        "docs": "node scripts/generate-docs.js"
+    }
+}

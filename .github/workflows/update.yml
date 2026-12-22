@@ -1,0 +1,43 @@
+name: Update API
+
+on:
+  # Sent by dota-image-tracker after a new version of the game
+  repository_dispatch:
+    types: [game-images-updated]
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+      actions: write
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+
+      - name: Update data
+        run: node update.js
+
+      - name: Generate docs
+        run: node scripts/generate-docs.js
+
+      - name: Commit changes
+        id: commit
+        uses: stefanzweifel/git-auto-commit-action@v7
+        with:
+          commit_message: "chore(data): update"
+
+      # Commits made by a workflow don't start other workflows
+      - name: Deploy docs
+        if: steps.commit.outputs.changes_detected == 'true'
+        run: gh workflow run deploy-docs.yml
+        env:
+          GH_TOKEN: ${{ github.token }}
