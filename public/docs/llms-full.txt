@@ -16,7 +16,7 @@ Every endpoint is a JSON file on GitHub, just GET it.
 - The files can be big. Grab the smallest one that has what you need, and leave `all.json` for when you really need it.
 - Every item has an `id` like `cosmetic-6943` or `set-acid-hydra`. Lists point to each other through it: `cosmetics[].sets[].id` is a `sets[].id`.
 - Every `id` you find in an item is in one of the lists, and in `all.json`.
-- `image` is null for the few items without an icon in the game files or on Steam.
+- `image` is null for the few items without an icon in the game files or on Steam. Most are tournament bundles, you can show the images in `contains` instead.
 - `marketable` comes from the game files. Items that only come from treasures or bundles that can't be traded can't be traded either.
 - Use `market_hash_name` to link to the Steam market, it's null when the item isn't marketable. Some items are only there with their quality before the name: `Genuine Entropic Shield`.
 
