@@ -4,6 +4,7 @@
     "type": "module",
     "scripts": {
         "update": "node update.js",
-        "docs": "node scripts/generate-docs.js"
+        "readme": "node scripts/readme-table.js",
+        "docs": "npx --yes github:ByMykel/littledocs build docs"
     }
 }

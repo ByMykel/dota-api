@@ -63,10 +63,11 @@ It needs Node 18 or newer and no dependencies.
 
 ```
 npm run update
+npm run readme
 npm run docs
 ```
 
-`npm run docs` builds the docs in `public/docs/`.
+`npm run readme` updates the table above. `npm run docs` builds the docs in `docs/dist/` with [littledocs](https://github.com/ByMykel/littledocs), and GitHub does the same when it deploys them.
 
 ## License
 

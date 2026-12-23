@@ -26,10 +26,8 @@ jobs:
       - name: Update data
         run: node update.js
 
-      - name: Generate docs
-        run: node scripts/generate-docs.js
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
+      - name: Update the README table
+        run: node scripts/readme-table.js
 
       - name: Read the manifest id
         id: manifest

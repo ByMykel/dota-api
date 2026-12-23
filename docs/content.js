@@ -1,0 +1,170 @@
+export const SUMMARY = "Dota 2 heroes and cosmetics in plain JSON, straight from the game files.";
+
+export const PURPOSE =
+    "Use it for anything that needs Dota 2 item data: inventory viewers, trading sites, Discord bots. Names, rarities, images, sets and treasures, all in one place. No API key, nothing to host.";
+
+export const TIPS = [
+    "Only things you collect are here. Tools, stickers, tournament tickets and similar items aren't.",
+    "The files can be big. Grab the smallest one that has what you need, and leave `all.json` for when you really need it.",
+    "Every item has an `id` like `cosmetic-6943` or `set-acid-hydra`. Lists point to each other through it: `cosmetics[].sets[].id` is a `sets[].id`.",
+    "Every `id` you find in an item is in one of the lists, and in `all.json`.",
+    "`image` is null for the few items without an icon in the game files or on Steam. Most are tournament bundles, you can show the images in `contains` instead.",
+    "`marketable` comes from the game files. Items that only come from treasures or bundles that can't be traded can't be traded either.",
+    "Use `market_hash_name` to link to the Steam market, it's null when the item isn't marketable. Some items are only there with their quality before the name: `Genuine Entropic Shield`.",
+];
+
+export const ENDPOINTS = [
+    {
+        id: "heroes",
+        file: "heroes.json",
+        title: "Heroes",
+        description: "Every hero, with its stats, abilities, talents and lore.",
+        notes: [
+            "`roles` goes from 0 to 3 in `level`, for all nine roles.",
+            "`stats` are the ones of level 1. In each attribute, `gain` is what it gets per level.",
+            "`cosmetics` is how many cosmetics the hero has in [Cosmetics](cosmetics.html).",
+            "Names, stats and images come from dota2.com, not from the item files.",
+        ],
+    },
+    {
+        id: "cosmetics",
+        file: "cosmetics.json",
+        title: "Cosmetics",
+        description: "Everything a hero can wear, piece by piece.",
+        notes: [
+            "`slot` is the part of the hero it replaces, like Weapon or Shoulder.",
+            "`sets` and `treasures` are where the piece comes from.",
+        ],
+    },
+    {
+        id: "sets",
+        file: "sets.json",
+        title: "Sets",
+        description: "Pieces that go together, almost always for one hero.",
+        notes: [
+            "`marketable` and `market_hash_name` are the ones of its bundle: the set `Battleseeker` is `Battleseeker Set` on the market.",
+            "They have no `def_index`, their `id` uses the name of the set in the game files.",
+        ],
+    },
+    {
+        id: "treasures",
+        file: "treasures.json",
+        title: "Treasures",
+        description: "Treasures and gifts, with what's inside.",
+        notes: [
+            "Only items of the other lists are in `contains`. Extras like battle pass levels, gem packs or name tags aren't.",
+            "`contains` has the normal items, `contains_rare` the bonus drops, with their `chance`.",
+            "`autograph` is for copies signed by a player or caster. It has the name and the original treasure, null for the rest.",
+            "Items only list the original treasures in `treasures`, not the signed copies.",
+        ],
+    },
+    {
+        id: "couriers",
+        file: "couriers.json",
+        title: "Couriers",
+        description: "Couriers that carry the items of the team.",
+    },
+    {
+        id: "wards",
+        file: "wards.json",
+        title: "Wards",
+        description: "Skins for observer and sentry wards.",
+    },
+    {
+        id: "taunts",
+        file: "taunts.json",
+        title: "Taunts",
+        description: "Animations a hero can do.",
+    },
+    {
+        id: "loading-screens",
+        file: "loading_screens.json",
+        title: "Loading screens",
+        description: "Images shown while a match loads.",
+        notes: ["The ones of teams aren't here, they don't have an image."],
+    },
+    {
+        id: "hud-skins",
+        file: "hud_skins.json",
+        title: "HUD skins",
+        description: "Skins for the game interface.",
+    },
+    {
+        id: "announcers",
+        file: "announcers.json",
+        title: "Announcers",
+        description: "Voices that narrate the match.",
+    },
+    {
+        id: "music",
+        file: "music.json",
+        title: "Music",
+        description: "Music packs.",
+    },
+    {
+        id: "cursor-packs",
+        file: "cursor_packs.json",
+        title: "Cursor packs",
+        description: "Skins for the mouse cursor.",
+    },
+    {
+        id: "terrains",
+        file: "terrains.json",
+        title: "Terrains",
+        description: "Skins for the whole map.",
+    },
+    {
+        id: "effects",
+        file: "effects.json",
+        title: "Effects",
+        description: "Emblems, versus screens, teleports, kill streaks and weather.",
+        notes: ["`item_type` says which one it is."],
+    },
+    {
+        id: "bundles",
+        file: "bundles.json",
+        title: "Bundles",
+        description: "Packs that aren't a set of one hero.",
+    },
+    {
+        id: "all",
+        file: "all.json",
+        title: "All items",
+        description: "Everything from every list in a single object, keyed by `id`.",
+        notes: ["It's the biggest file. Use the smaller lists unless you need to look up any item by `id`."],
+    },
+];
+
+export const FIELDS = {
+    id: "Unique identifier",
+    def_index: "Id of the item in the game files",
+    name: "Display name",
+    description: "In-game description",
+    item_type: "Item type, like Sword or Taunt",
+    rarity: "Rarity and its hex color",
+    image: "Image URL",
+    created_at: "Date it was added",
+    marketable: "Can be sold on the Steam market",
+    market_hash_name: "Steam market name without the quality, null when it isn't marketable",
+    original: "Raw values from the game files",
+    heroes: "Heroes that can use it, empty when it isn't for a hero",
+    treasures: "Treasures it comes in",
+    contains: "What's inside",
+    contains_rare: "Bonus drops and their chance",
+    autograph: "Who signed it, and the original treasure",
+    slot: "Part of the hero it goes on",
+    styles: "Names of its styles",
+    sets: "Sets it's in",
+    items: "Pieces of the set",
+    summary: "One line about the hero",
+    lore: "Story of the hero",
+    attribute: "Main attribute",
+    attack_type: "Melee or ranged",
+    complexity: "How hard it is to play, from 1 to 3",
+    roles: "Roles and their level, from 0 to 3",
+    stats: "Attributes, health, mana, damage, speed and vision",
+    abilities: "Abilities, with their values, image and video",
+    talents: "The two options of each talent level",
+    cosmetics: "Number of cosmetics it has",
+    render: "Transparent render of the hero",
+};
