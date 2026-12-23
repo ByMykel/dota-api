@@ -891,13 +891,23 @@ heroes = requests.get(&quot;https://raw.githubusercontent.com/ByMykel/dota-api/m
                 </ul>
                 <h3>Good to know</h3>
                 <ul><li>Only things you collect are here. Tools, stickers, tournament tickets and similar items aren't.</li><li>The files can be big. Grab the smallest one that has what you need, and leave <code>all.json</code> for when you really need it.</li><li>Every item has an <code>id</code> like <code>cosmetic-6943</code> or <code>set-acid-hydra</code>. Lists point to each other through it: <code>cosmetics[].sets[].id</code> is a <code>sets[].id</code>.</li><li>Every <code>id</code> you find in an item is in one of the lists, and in <code>all.json</code>.</li><li><code>image</code> is null for the few items without an icon in the game files or on Steam. Most are tournament bundles, you can show the images in <code>contains</code> instead.</li><li><code>marketable</code> comes from the game files. Items that only come from treasures or bundles that can't be traded can't be traded either.</li><li>Use <code>market_hash_name</code> to link to the Steam market, it's null when the item isn't marketable. Some items are only there with their quality before the name: <code>Genuine Entropic Shield</code>.</li></ul>
+
+                
+                <h2 id="contributors">Contributors</h2>
+                <p>Thanks to everyone who has helped out.</p>
+                <style>
+                    .contributor-list { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+                    .contributor-list img { display: block; width: 44px; height: 44px; border-radius: 50%; background: var(--bg-soft); border: 1px solid var(--border); }
+                    .contributor-list a { border-radius: 50%; }
+                </style>
+                <div class="contributor-list"><a href="https://github.com/ByMykel/dota-api/commits?author=ByMykel" target="_blank" rel="noopener" title="ByMykel"><img src="https://avatars.githubusercontent.com/u/38622893?v=4&amp;s=88" alt="ByMykel" width="44" height="44" loading="lazy"></a></div>
                 <p class="footer-note">Not affiliated with Valve. Dota 2 is a trademark of Valve Corporation. All game content, including names, images and data, belongs to Valve or its respective owners. Source on <a href="https://github.com/ByMykel/dota-api">GitHub</a>.</p>
             </main>
 
             <aside class="toc" aria-label="On this page">
                 <p class="toc-title">On this page</p>
                 <ul>
-                    <li><a href="#base-url">Base URL</a></li><li><a href="#llms">Working with LLMs</a></li>
+                    <li><a href="#base-url">Base URL</a></li><li><a href="#llms">Working with LLMs</a></li><li><a href="#contributors">Contributors</a></li>
                 </ul>
             </aside>
         </div>

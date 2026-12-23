@@ -28,6 +28,8 @@ jobs:
 
       - name: Generate docs
         run: node scripts/generate-docs.js
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
 
       - name: Commit changes
         id: commit
