@@ -89,4 +89,7 @@ export const NOT_ON_MARKET = [
     "31218", // Thalassic Slayer - Loading Screen
     "31240", // Sunken Singularity - Loading Screen
     "31294", // Caustic Corruption - Loading Screen
+
+    // Bundle that isn't in the store or in any treasure. Its pieces can be sold
+    "29344", // Legacy Bindings of Deep Magma
 ];
