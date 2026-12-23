@@ -3,7 +3,7 @@
 Everything a hero can wear, piece by piece.
 
 - URL: https://raw.githubusercontent.com/ByMykel/dota-api/main/public/api/en/cosmetics.json
-- Size: 22.0 MB, 10,752 items
+- Size: 21.6 MB, 10,421 items
 - `slot` is the part of the hero it replaces, like Weapon or Shoulder.
 - `sets` and `treasures` are where the piece comes from.
 
@@ -107,6 +107,6 @@ A real item from the English file, with long arrays and text cut short.
       // 2 more
     ],
   },
-  // 10,751 more
+  // 10,420 more
 ]
 ```

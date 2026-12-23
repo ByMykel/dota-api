@@ -3,7 +3,7 @@
 Pieces that go together, almost always for one hero.
 
 - URL: https://raw.githubusercontent.com/ByMykel/dota-api/main/public/api/en/sets.json
-- Size: 6.6 MB, 1,929 items
+- Size: 6.5 MB, 1,866 items
 - `marketable` and `market_hash_name` are the ones of its bundle: the set `Battleseeker` is `Battleseeker Set` on the market.
 - They have no `def_index`, their `id` uses the name of the set in the game files.
 
@@ -101,6 +101,6 @@ A real item from the English file, with long arrays and text cut short.
       image_inventory: "econ/sets/DOTA_Item_Aberrant_Observer",
     },
   },
-  // 1,928 more
+  // 1,865 more
 ]
 ```

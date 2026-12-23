@@ -22,13 +22,13 @@ https://raw.githubusercontent.com/ByMykel/dota-api/main/public/api/en/{file}
 | File | What's inside | Items | Size |
 | --- | --- | ---: | ---: |
 | [`heroes.json`](https://bymykel.github.io/dota-api/heroes.html) | Every hero, with its stats, abilities, talents and lore | 128 | 1.2 MB |
-| [`cosmetics.json`](https://bymykel.github.io/dota-api/cosmetics.html) | Everything a hero can wear, piece by piece | 10,752 | 22.0 MB |
-| [`sets.json`](https://bymykel.github.io/dota-api/sets.html) | Pieces that go together, almost always for one hero | 1,929 | 6.6 MB |
+| [`cosmetics.json`](https://bymykel.github.io/dota-api/cosmetics.html) | Everything a hero can wear, piece by piece | 10,421 | 21.6 MB |
+| [`sets.json`](https://bymykel.github.io/dota-api/sets.html) | Pieces that go together, almost always for one hero | 1,866 | 6.5 MB |
 | [`treasures.json`](https://bymykel.github.io/dota-api/treasures.html) | Treasures and gifts, with what's inside | 975 | 9.8 MB |
-| [`couriers.json`](https://bymykel.github.io/dota-api/couriers.html) | Couriers that carry the items of the team | 218 | 341 KB |
+| [`couriers.json`](https://bymykel.github.io/dota-api/couriers.html) | Couriers that carry the items of the team | 217 | 340 KB |
 | [`wards.json`](https://bymykel.github.io/dota-api/wards.html) | Skins for observer and sentry wards | 86 | 78 KB |
 | [`taunts.json`](https://bymykel.github.io/dota-api/taunts.html) | Animations a hero can do | 123 | 106 KB |
-| [`loading_screens.json`](https://bymykel.github.io/dota-api/loading-screens.html) | Images shown while a match loads | 1,195 | 985 KB |
+| [`loading_screens.json`](https://bymykel.github.io/dota-api/loading-screens.html) | Images shown while a match loads | 1,172 | 970 KB |
 | [`hud_skins.json`](https://bymykel.github.io/dota-api/hud-skins.html) | Skins for the game interface | 96 | 64 KB |
 | [`announcers.json`](https://bymykel.github.io/dota-api/announcers.html) | Voices that narrate the match | 61 | 51 KB |
 | [`music.json`](https://bymykel.github.io/dota-api/music.html) | Music packs | 25 | 20 KB |
@@ -36,7 +36,7 @@ https://raw.githubusercontent.com/ByMykel/dota-api/main/public/api/en/{file}
 | [`terrains.json`](https://bymykel.github.io/dota-api/terrains.html) | Skins for the whole map | 13 | 9 KB |
 | [`effects.json`](https://bymykel.github.io/dota-api/effects.html) | Emblems, versus screens, teleports, kill streaks and weather | 42 | 41 KB |
 | [`bundles.json`](https://bymykel.github.io/dota-api/bundles.html) | Packs that aren't a set of one hero | 259 | 692 KB |
-| [`all.json`](https://bymykel.github.io/dota-api/all.html) | Everything from every list in a single object, keyed by `id` | 15,924 | 42.3 MB |
+| [`all.json`](https://bymykel.github.io/dota-api/all.html) | Everything from every list in a single object, keyed by `id` | 15,506 | 41.8 MB |
 <!-- ENDPOINTS:END -->
 
 ## Marketable

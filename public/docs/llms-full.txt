@@ -212,7 +212,7 @@ A real item from the English file, with long arrays and text cut short.
 Everything a hero can wear, piece by piece.
 
 - URL: https://raw.githubusercontent.com/ByMykel/dota-api/main/public/api/en/cosmetics.json
-- Size: 22.0 MB, 10,752 items
+- Size: 21.6 MB, 10,421 items
 - `slot` is the part of the hero it replaces, like Weapon or Shoulder.
 - `sets` and `treasures` are where the piece comes from.
 
@@ -316,7 +316,7 @@ A real item from the English file, with long arrays and text cut short.
       // 2 more
     ],
   },
-  // 10,751 more
+  // 10,420 more
 ]
 ```
 
@@ -325,7 +325,7 @@ A real item from the English file, with long arrays and text cut short.
 Pieces that go together, almost always for one hero.
 
 - URL: https://raw.githubusercontent.com/ByMykel/dota-api/main/public/api/en/sets.json
-- Size: 6.6 MB, 1,929 items
+- Size: 6.5 MB, 1,866 items
 - `marketable` and `market_hash_name` are the ones of its bundle: the set `Battleseeker` is `Battleseeker Set` on the market.
 - They have no `def_index`, their `id` uses the name of the set in the game files.
 
@@ -423,7 +423,7 @@ A real item from the English file, with long arrays and text cut short.
       image_inventory: "econ/sets/DOTA_Item_Aberrant_Observer",
     },
   },
-  // 1,928 more
+  // 1,865 more
 ]
 ```
 
@@ -569,7 +569,7 @@ A real item from the English file, with long arrays and text cut short.
 Couriers that carry the items of the team.
 
 - URL: https://raw.githubusercontent.com/ByMykel/dota-api/main/public/api/en/couriers.json
-- Size: 341 KB, 218 items
+- Size: 340 KB, 217 items
 
 ### Schema
 
@@ -642,7 +642,7 @@ A real item from the English file, with long arrays and text cut short.
       // 7 more
     ],
   },
-  // 217 more
+  // 216 more
 ]
 ```
 
@@ -798,7 +798,7 @@ A real item from the English file, with long arrays and text cut short.
 Images shown while a match loads.
 
 - URL: https://raw.githubusercontent.com/ByMykel/dota-api/main/public/api/en/loading_screens.json
-- Size: 985 KB, 1,195 items
+- Size: 970 KB, 1,172 items
 - The ones of teams aren't here, they don't have an image.
 
 ### Schema
@@ -861,7 +861,7 @@ A real item from the English file, with long arrays and text cut short.
       },
     ],
   },
-  // 1,194 more
+  // 1,171 more
 ]
 ```
 
@@ -1391,7 +1391,7 @@ A real item from the English file, with long arrays and text cut short.
 Everything from every list in a single object, keyed by `id`.
 
 - URL: https://raw.githubusercontent.com/ByMykel/dota-api/main/public/api/en/all.json
-- Size: 42.3 MB, 15,924 items
+- Size: 41.8 MB, 15,506 items
 - It's the biggest file. Use the smaller lists unless you need to look up any item by `id`.
 
 ### Schema
@@ -1547,6 +1547,6 @@ A real item from the English file, with long arrays and text cut short.
       name: "npc_dota_hero_antimage",
     },
   },
-  // 15,923 more ids
+  // 15,505 more ids
 }
 ```

@@ -3,7 +3,7 @@
 Couriers that carry the items of the team.
 
 - URL: https://raw.githubusercontent.com/ByMykel/dota-api/main/public/api/en/couriers.json
-- Size: 341 KB, 218 items
+- Size: 340 KB, 217 items
 
 ## Schema
 
@@ -76,6 +76,6 @@ A real item from the English file, with long arrays and text cut short.
       // 7 more
     ],
   },
-  // 217 more
+  // 216 more
 ]
 ```

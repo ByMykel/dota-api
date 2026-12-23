@@ -3,7 +3,7 @@
 Everything from every list in a single object, keyed by `id`.
 
 - URL: https://raw.githubusercontent.com/ByMykel/dota-api/main/public/api/en/all.json
-- Size: 42.3 MB, 15,924 items
+- Size: 41.8 MB, 15,506 items
 - It's the biggest file. Use the smaller lists unless you need to look up any item by `id`.
 
 ## Schema
@@ -159,6 +159,6 @@ A real item from the English file, with long arrays and text cut short.
       name: "npc_dota_hero_antimage",
     },
   },
-  // 15,923 more ids
+  // 15,505 more ids
 }
 ```
