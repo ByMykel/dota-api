@@ -43,7 +43,7 @@ A real item from the English file, with long arrays and text cut short.
       name: "Legendary",
       color: "#d32ce6",
     },
-    image: "https://raw.githubusercontent.com/ByMykel/dota-image-tracker/main/static/panorama/images/econ/tools/ti8_hero_relic.png",
+    image: "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttydbPaERSR0Wqmu7LAocGJG51EejH-Ldm_WpMGmY2kRw-I73pA2-RxuiyJKzrHUJ7…",
     created_at: "2018-05-07",
     marketable: true,
     market_hash_name: "Emblem of the Crystal Echelon",

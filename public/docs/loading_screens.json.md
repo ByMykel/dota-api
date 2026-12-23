@@ -3,7 +3,7 @@
 Images shown while a match loads.
 
 - URL: https://raw.githubusercontent.com/ByMykel/dota-api/main/public/api/en/loading_screens.json
-- Size: 970 KB, 1,172 items
+- Size: 971 KB, 1,172 items
 - The ones of teams aren't here, they don't have an image.
 
 ## Schema

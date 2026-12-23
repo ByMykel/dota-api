@@ -3,7 +3,7 @@
 Packs that aren't a set of one hero.
 
 - URL: https://raw.githubusercontent.com/ByMykel/dota-api/main/public/api/en/bundles.json
-- Size: 692 KB, 259 items
+- Size: 693 KB, 259 items
 
 ## Schema
 
