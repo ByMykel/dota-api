@@ -46,8 +46,16 @@ const isGift = item => item.tool?.type === "gift" && !item.tool.usage.loot_list.
 
 const getCategory = item => (isGift(item) ? "treasure" : categoryOf[item.prefab]);
 
+// Workshop items that were added to the files, most of them to vote for them, but never came out.
+// "Vote_Only" in the name isn't enough to tell, because Greevil Master has it and people own it.
+// One tournament bundle has the attribute too, but it isn't from the Workshop.
+const isUnreleased = item =>
+    getAttribute(item, "workshop accepted") === "0" &&
+    item.item_type_name !== "#DOTA_WearableType_Tournament_Bundle";
+
 // The loading screens without an image are the ones of teams
-const isListed = item => item.category && (item.category !== "loading_screen" || itemImage(item));
+const isListed = item =>
+    item.category && !isUnreleased(item) && (item.category !== "loading_screen" || itemImage(item));
 
 export const bundleItems = bundle =>
     Object.keys(bundle.bundle ?? {})

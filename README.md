@@ -51,7 +51,7 @@ Many treasures have copies signed by a caster or player. They are in `treasures.
 
 ## What's left out
 
-Only things you collect are here. Tools, stickers, tournament tickets and similar items are left out, also from the contents of treasures and bundles. The prefabs in use are in `CATEGORIES`, in `utils/gameData.js`.
+Only things you collect are here. Tools, stickers, tournament tickets and similar items are left out, also from the contents of treasures and bundles. The prefabs in use are in `CATEGORIES`, in `utils/gameData.js`. Workshop items that are in the game files but never came out, like the sets that lost a Collector's Cache vote, are left out too.
 
 ## How it works
 

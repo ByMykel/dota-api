@@ -74,9 +74,19 @@ export const ON_MARKET = [
     "34539", // Mega-Kills: Ringmaster
 ];
 
-// Treasures that disappeared when their event ended, so nobody can sell them. The game files don't
-// say they can't be traded, and an expiration date alone isn't enough to tell
+// Items that nobody can sell, even though the game files don't say they can't be traded
 export const NOT_ON_MARKET = [
+    // Treasures that disappeared when their event ended. An expiration date alone isn't enough to tell
     "10046", // Treasure of Champions
     "10047", // Treasure of Challengers
+
+    // Loading screens that aren't in the bundle of their set or in any treasure
+    "12646", // Alchemist-Jungle Chief Loadingscreen
+    "13717", // Fury of the Damned Loading Screen
+    "17931", // Herald of the Gar Beast Loading Screen
+    "18717", // Song of the Bluebird - Loading Screen
+    "25737", // Seed of Sorrow - Loading Screen
+    "31218", // Thalassic Slayer - Loading Screen
+    "31240", // Sunken Singularity - Loading Screen
+    "31294", // Caustic Corruption - Loading Screen
 ];
