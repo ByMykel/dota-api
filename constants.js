@@ -73,3 +73,10 @@ export const ON_MARKET = [
     "34538", // Announcer: Ringmaster
     "34539", // Mega-Kills: Ringmaster
 ];
+
+// Treasures that disappeared when their event ended, so nobody can sell them. The game files don't
+// say they can't be traded, and an expiration date alone isn't enough to tell
+export const NOT_ON_MARKET = [
+    "10046", // Treasure of Champions
+    "10047", // Treasure of Challengers
+];

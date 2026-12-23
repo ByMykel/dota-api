@@ -1,4 +1,4 @@
-import { ON_MARKET } from "../constants.js";
+import { NOT_ON_MARKET, ON_MARKET } from "../constants.js";
 import { state } from "./gameData.js";
 import { heroRefs } from "./heroes.js";
 import { slug, uniqueById } from "./helpers.js";
@@ -31,6 +31,7 @@ export const getSlot = key => {
 // Everyone has the default items, so nobody can sell them
 export const isMarketable = item => {
     if (ON_MARKET.includes(item.def_index)) return true;
+    if (NOT_ON_MARKET.includes(item.def_index)) return false;
     return item.baseitem !== "1" && !hasOwnLock(item) && !state.lockedBySource.has(item.name);
 };
 
