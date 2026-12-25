@@ -37,7 +37,7 @@ jobs:
         id: commit
         uses: stefanzweifel/git-auto-commit-action@v7
         with:
-          commit_message: "manifest ${{ steps.manifest.outputs.id }}"
+          commit_message: "chore: update data (manifest ${{ steps.manifest.outputs.id }})"
 
       - name: Update dota-items
         if: steps.commit.outputs.changes_detected == 'true'
